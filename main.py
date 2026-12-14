@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Loaf Achieved, version 2 (tiptoe overhead composition).
+"""Loaf Achieved, version 3 (close-up composition).
 
 A tiny flour-dusted kitchen robot proudly hoists a lopsided
 sourdough loaf. Drawn procedurally with Pillow at 2x and
@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 S = 2  # supersampling factor
 W = H = 1024
-VARIANT = 2  # 1 front hero, 2 tiptoe overhead, 3 close-up
+VARIANT = 3  # 1 front hero, 2 tiptoe overhead, 3 close-up
 
 
 def sc(v):
